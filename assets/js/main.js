@@ -120,7 +120,12 @@ var AREAS = { NE1: "Newcastle city centre", NE2: "Jesmond, Sandyford", NE3: "Gos
     data.set("frequency", val("frequency"));
     fetch(form.action, { method: "POST", body: data, headers: { Accept: "application/json" } })
       .then(function (res) {
-        if (!res.ok) throw new Error(res.status);
+        if (!res.ok) {
+          // Formspree refused the background send (for example reCAPTCHA is on).
+          // Fall back to a normal form post, which Formspree always accepts.
+          HTMLFormElement.prototype.submit.call(form);
+          return;
+        }
         $("formBody").hidden = true;
         var done = $("done"); done.hidden = false; done.focus();
         form.scrollIntoView({ block: "start" });
