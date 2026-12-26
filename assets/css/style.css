@@ -147,6 +147,7 @@ textarea{min-height:90px;resize:vertical}
 .hp{position:absolute;left:-5000px;width:1px;height:1px;overflow:hidden}
 .err{color:#d0453a;font-weight:600;min-height:1.4em;margin:14px 0 6px}
 aside.sum{position:sticky;top:100px;display:grid;gap:14px}
+.sum .err{color:#d0453a}
 .est{background:var(--sun);color:#1F3A5F;border-radius:22px;padding:24px}
 .est h2{color:#1F3A5F;margin:0;font-size:19px}
 .big{font-size:44px;font-weight:800;line-height:1.05;margin:8px 0 2px;letter-spacing:-.03em}
@@ -183,3 +184,29 @@ footer .legal{grid-column:1/-1;border-top:1px solid #2a4366;padding-top:16px;fon
 .h3{font-size:19px;font-weight:700}
 .est .note-s{font-size:13px;opacity:.85;margin-top:12px}
 @media(max-width:560px){th,td{padding:10px 8px;font-size:15px}.pk{padding:14px}}
+
+/* quote page: extras, checkboxes, price panel and buttons */
+.chks{display:grid;gap:10px}
+label.chk{display:flex;align-items:flex-start;gap:10px;font-weight:500;font-size:15px;cursor:pointer;line-height:1.4}
+label.chk input{flex:none;width:22px;height:22px;min-height:0;margin:0;padding:0;accent-color:#1F3A5F}
+label.chk[hidden],label.l[hidden],.seg label[hidden]{display:none}
+.iron{max-width:220px;margin-left:32px}
+.est .strong{font-weight:700;font-size:16px}
+.est .parts{font-size:13px;opacity:.85}
+.est .dep{display:grid;grid-template-columns:auto auto;justify-content:start;gap:2px 10px;margin:12px 0 0;font-size:16px}
+.est .dep dt{font-weight:600}.est .dep dd{margin:0;font-weight:800}
+.est .big-s{font-size:24px;font-weight:800;line-height:1.2;margin:8px 0}
+.est [hidden]{display:none}
+.acts{background:var(--bg);color:var(--ink);border-radius:22px;padding:20px;display:grid;gap:10px;margin-top:14px}
+.acts .btn{white-space:normal;text-align:center;line-height:1.2}
+.acts .err{margin:0;min-height:0}
+.acts .err:empty{display:none}
+.walink{font-weight:700;text-align:center;color:var(--head)}
+#sumWrap[hidden]{display:none}
+.hero .reply{font-size:16px;margin:14px 0 0;color:#d9e2ee}
+@media(max-width:560px){.pk th,.pk td{padding:9px 5px;font-size:14px}.pk td:first-child{white-space:nowrap}}
+/* homepage: hero subheading and "How it works" steps */
+.hero .sub{font-size:20px;font-weight:600;color:#fff;margin:0 0 14px}
+.steps{list-style:none;padding:0;margin-bottom:0}
+.num{color:var(--sun);font-size:24px;font-weight:800;line-height:1}
+.steps+.cta .btn,.bkb{white-space:normal;text-align:center;line-height:1.2;padding-block:10px}
