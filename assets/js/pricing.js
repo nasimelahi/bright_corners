@@ -8,7 +8,7 @@ var PRICING = {
   FOUNDING_OFFER_ACTIVE: true,            // false hides all founding-offer text and calculations
   FOUNDING_OFFER_PERCENT: 10,             // % off the base price of the first clean, rounded DOWN to whole pounds
   GOOGLE_REVIEW_LINK: "GOOGLE_REVIEW_LINK", // paste your Google review link here (starts with https://)
-  FACEBOOK_URL: "",                       // optional: your Facebook page link, shown in the footer
+  FACEBOOK_URL: "https://www.facebook.com/profile.php?id=61597301924896", // your Facebook page, shown in the footer
 
   /* ===== Regular clean, per visit (1 bathroom included) ===== */
   regular: {
